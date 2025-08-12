@@ -1,0 +1,1 @@
+import{u as t,j as e}from"./index-b-KFusSB.js";import"https://mkosir.github.io/react-parallax-tilt/assets/nyc-r1qeEIlt.jpg";function r(){const{t:n}=t();return e.jsx("div",{className:"container",children:e.jsx("div",{className:"page h-screen not_found flex items-center justify-center gap-[100px] ",children:n("not found")})})}export{r as default};
