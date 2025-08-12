@@ -19,35 +19,8 @@ export default function About() {
   const ZoomInScrollOut = batch(StickyIn(), FadeIn(), ZoomIn());
   const FadeUp = batch(Fade(), Move(), Sticky());
   const name = "SEHAM".split("");
-console.log("name",name)
-
-
-
-  // const [position, setPosition] = useState({ x: 0, y: 0 });
-
-  // useEffect(() => {
-  //   const moveHandler = (e) => {
-  //     setPosition({ x: e.clientX, y: e.clientY });
-  //   };
-  //   window.addEventListener("mousemove", moveHandler);
-  //   return () => {
-  //     window.removeEventListener("mousemove", moveHandler);
-  //   };
-  // }, []);
   return (
-    <ScrollContainer className="text-center bg-amber-300">
-   {/* <div
-  className="fixed top-0 left-0 w-14 h-14 rounded-full pointer-events-none 
-             bg-gradient-to-r opacity-80
-             flex items-center justify-center animate-[pulse_2s_ease-in-out_infinite]"
-  style={{
-    transform: `translate(${position.x - 16}px, ${position.y - 16}px)`,
-  }}
->
-    {svgGlare}
-
-        </div> */}
-    {/* {svgGlare} */}
+    <ScrollContainer className="text-center">
           {/* {name.map((letter, index) => ( */}
        <ScrollPage page={0}>
             <div className="flex  items-center justify-center gap-10 w-full h-full text-[40px]  sm:text-[80px]  lg:text-[100px] font-bold">

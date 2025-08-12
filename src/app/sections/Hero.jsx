@@ -1,8 +1,6 @@
 import Tilt from 'react-parallax-tilt';
 import { logo, task_img } from '../../assets/images/Images';
 // import { useLocoScroll } from '../custom_hooks/useLocoScroll';
-import { motion, useScroll, useTransform ,useMotionValue } from "framer-motion";
-import LocomotiveScroll from "locomotive-scroll";
 import { useEffect, useRef } from 'react';
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
