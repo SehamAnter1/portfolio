@@ -46,13 +46,6 @@ export default function About() {
     <div className="absolute bottom-20 right-20 w-40 h-40 bg-gradient-to-br from-blue-400 to-green-400 rounded-full opacity-30 blur-xl">
       e
     </div>
-
-    </Animator>
-    {/* Animated Text */}
-    <Animator animation={batch(Fade(), Sticky(), MoveOut(0, 200))}>
-      <span className="text-lg sm:text-xl lg:text-3xl font-bold text-center">
-        Welcome to my portfolio 👋
-      </span>
     </Animator>
   </div>
 </ScrollPage>
