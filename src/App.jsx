@@ -16,7 +16,6 @@ import AuthContext from "./app/Context/AuthContext.jsx";
 import { useLocoScroll } from "./app/custom_hooks/useLocoScroll.js";
 import Hero from "./app/sections/Hero.jsx";
 import Projects from "./app/sections/Projects.jsx";
-import HorizontalScroll from "./app/sections/HorizontalScroll.jsx";
 import New_Projects from "./app/sections/New_Projects.jsx";
 import About from "./app/sections/About.jsx";
 import InteractiveParticles from "./app/sections/Twinkles.jsx";
@@ -50,8 +49,7 @@ function App() {
                     <Hero />
                     <About/>
                     <Projects />
-                    <HorizontalScroll />
-                    <New_Projects/>
+HorizontalScroll
 <DropletCursor/>
 
                 <BrowserRouter>
