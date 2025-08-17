@@ -19,7 +19,9 @@ export default function Projects() {
             data-scroll
             data-scroll-speed={(i % 2 === 0) ? "1" : "-1"}
           >
-            <img src={task_img} alt="project img" className="h-[200px]" />
+            <img src={task_img} alt="project img" className="h-[200px] object-cover rounded-md" 
+            loading="lazy"
+            />
             <h3 className="text-xl font-bold mb-2">Project {i}</h3>
             <p>Some quick description about the project and its features.</p>
             {/* tags */}

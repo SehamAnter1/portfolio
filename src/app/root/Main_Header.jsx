@@ -24,7 +24,7 @@ export default function Main_Header() {
    const {t} = useTranslation();
     return (
         <div className="container   w-full  h-[80px] fixed z-[9999999] top-0">
-            <div className="navbar mx-auto w-full h-[80px]  flex items-center justify-between">
+            <div className=" mx-auto w-full h-[80px]  flex items-center justify-between">
                
                      <div
                      className="w-[44px] h-[44px] bg-foreground border-[1px] border-on-surface-outline flex items-center justify-center object-cover rounded-full"

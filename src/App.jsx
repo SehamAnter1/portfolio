@@ -21,47 +21,46 @@ import About from "./app/sections/About.jsx";
 import InteractiveParticles from "./app/sections/Twinkles.jsx";
 import DropletCursor from "./app/components/Custom_Cursor.jsx";
 const languages = [
-    {
-        code: "en",
-        name: "English",
-        country_code: "gb",
-    },
-    {
-        code: "ar",
-        name: "العربية",
-        dir: "rtl",
-        country_code: "sa",
-    },
+  {
+    code: "en",
+    name: "English",
+    country_code: "gb",
+  },
+  {
+    code: "ar",
+    name: "العربية",
+    dir: "rtl",
+    country_code: "sa",
+  },
 ];
 function App() {
-    const currentLanguageCode = cookies.get("i18next") || "en";
-    const currentLanguage = languages.find((l) => l.code === currentLanguageCode);
-    const { t } = useTranslation();
-    useEffect(() => {
-        document.body.dir = currentLanguage.dir || "ltr";
-    }, [currentLanguage, t]);
-    //   useLocoScroll(true);
-    return (
-        <>
-            <div className={` main_layout overflow-x-hidden relative `}>
-              
-                    <InteractiveParticles  />       
-                    <Hero />
-                    <About/>
-                    <Projects />
-HorizontalScroll
-<DropletCursor/>
+  const currentLanguageCode = cookies.get("i18next") || "en";
+  const currentLanguage = languages.find((l) => l.code === currentLanguageCode);
+  const { t } = useTranslation();
+  useEffect(() => {
+    document.body.dir = currentLanguage.dir || "ltr";
+  }, [currentLanguage, t]);
+  //   useLocoScroll(true);
+  return (
+    <>
+      <div className={` main_layout overflow-x-hidden relative `}>
 
-                <BrowserRouter>
-                    <Routes>
-                        <Route path="/" element={<Layout />}>
-                            <Route path="*" element={<Not_Found />} />
-                        </Route>
-                    </Routes>
-                </BrowserRouter>
-            </div>
-        </>
-    );
+        <InteractiveParticles />
+        <Hero />
+        <About />
+        <Projects />
+        <DropletCursor />
+
+        <BrowserRouter>
+          <Routes>
+            <Route path="/" element={<Layout />}>
+              <Route path="*" element={<Not_Found />} />
+            </Route>
+          </Routes>
+        </BrowserRouter>
+      </div>
+    </>
+  );
 }
 
 export default App;
