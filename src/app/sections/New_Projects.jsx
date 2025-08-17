@@ -13,8 +13,8 @@ export default function ProjectsMotion() {
   const ZoomInScrollOut = batch(StickyIn(), FadeIn(), ZoomIn());
 
   const projects = [
-    { id: 1, name: "Project 1", color: "bg-blue-500" },
-    { id: 2, name: "Project 2", color: "bg-green-500" },
+    { id: 1, name: "Leadership", color: "bg-blue-500" },
+    { id: 2, name: "PS", color: "bg-green-500" },
     { id: 3, name: "Project 3", color: "bg-red-500" },
     { id: 4, name: "Project 4", color: "bg-yellow-500" },
   ];

@@ -1,11 +1,13 @@
 import React, { useRef, useState } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import * as THREE from "three";
+import { useDarkMode } from "../Context/useDarkMode";
 
 const PARTICLE_COUNT = 40;
 const CONNECTION_DISTANCE = 13;
 
 function Particles() {
+  const {darkMode}= useDarkMode();
   const pointsRef = useRef();
   const linesRef = useRef();
   const { mouse, size } = useThree();
@@ -106,7 +108,7 @@ function Particles() {
 
       <lineSegments ref={linesRef}>
         <bufferGeometry />
-        <lineBasicMaterial color="var(--foreground)" transparent opacity={0.5} />
+        <lineBasicMaterial color="var(--foreground)" transparent opacity={darkMode?0.15:1} />
       </lineSegments>
     </>
   );
@@ -117,7 +119,7 @@ export default function InteractiveParticles() {
     <Canvas
       orthographic
       camera={{ zoom: 15, position: [0, 0, 70] }}
-      style={{ position:'fixed' ,height: "100vh", zIndex:9999999}}
+      style={{ position:'fixed' ,height: "100vh", zIndex:999}}
     >
       <Particles />
     </Canvas>
