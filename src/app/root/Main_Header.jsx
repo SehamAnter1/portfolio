@@ -23,7 +23,7 @@ export default function Main_Header() {
     const {darkMode, setDarkMode} = useDarkMode();
    const {t} = useTranslation();
     return (
-        <div className="container   w-full  h-[80px] fixed z-[9999999] top-0">
+        <div className="container   mx-auto w-full  h-[80px]  fix ed z-[9999999] ">
             <div className=" mx-auto w-full h-[80px]  flex items-center justify-between">
                
                      <div

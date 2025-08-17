@@ -2,9 +2,6 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { lazy, useContext, useEffect } from "react";
 import "locomotive-scroll/dist/locomotive-scroll.css";
 
-const Layout = lazy(() => import("./Layout.jsx"));
-// pages
-
 // Not_Found
 const Not_Found = lazy(() => import("./app/pages/Not_Found"));
 
@@ -20,6 +17,7 @@ import New_Projects from "./app/sections/New_Projects.jsx";
 import About from "./app/sections/About.jsx";
 import InteractiveParticles from "./app/sections/Twinkles.jsx";
 import DropletCursor from "./app/components/Custom_Cursor.jsx";
+import Main_Header from "./app/root/Main_Header.jsx";
 const languages = [
   {
     code: "en",
@@ -44,20 +42,12 @@ function App() {
   return (
     <>
       <div className={` main_layout overflow-x-hidden relative `}>
-
+<Main_Header/>
         <InteractiveParticles />
         <Hero />
         <About />
         <Projects />
         <DropletCursor />
-
-        <BrowserRouter>
-          <Routes>
-            <Route path="/" element={<Layout />}>
-              <Route path="*" element={<Not_Found />} />
-            </Route>
-          </Routes>
-        </BrowserRouter>
       </div>
     </>
   );
